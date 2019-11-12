@@ -1,5 +1,5 @@
-Í þessu verkefni ætla ég að nota venjulega vefmyndavél til þess að fylgjast með maneskju, estimata hvar fæturnir eru og gera svo virtal trackers á fótonu og mjöðmunum sem SteamVR notar til þess að að láta fætur manneskjurnar sjást í VR forritum án þess að nota dýptarmyndavél eða dýra trackers.
+Í þessu verkefni ætla ég að nota venjulega vefmyndavél til þess að fylgjast með notandanum, estimata hvar fæturnir eru og gera svo virtal trackers á fótonu og mjöðmunum sem SteamVR notar til þess að að láta fætur manneskjurnar sjást í VR forritum án þess að nota dýptarmyndavél eða dýra trackers.
 
-Til þess að fylgja manneskjunni mun ég nota posenet sem keyrir á JavaScript útgáfunni af TensorFlow. Eina ástæðan fyrir því að ég er að nota þetta library en ekki eitthvað annað sem keyrir í forritunartugumáli sem getur talað beint við töluna er vegna þess að þetta library kemur með þjálfuðu módeli svo að ég þarf ekki að þjálfa mitt eigið módel.
+Til þess að fá input frá notendanum mun eg nota posenet sem keyrir á JavaScript útgáfunni af TensorFlow. Eina ástæðan fyrir því að ég er að nota þetta library en ekki eitthvað annað sem keyrir í forritunartugumáli sem getur talað beint við töluna er vegna þess að þetta library kemur með þjálfuðu módeli svo að ég þarf ekki að þjálfa mitt eigið módel.
 
-Til þess að búa til virtual trackers og plata SteamVR til þess að nota þá mun ég nota OpenVR-InputEmulator sem ég mun gefa skipanir í gegnum Python, Python kóðinn mun gefa OpenVR-InputEmulator skipanir í gegnum command prompt.
+Output forritsins verða skipanir sem fara í gegnum OpenVR-InputEmulator og enda svo hjá SteamVR til þess að plata SteamVR að notandinn sé með trackera á fótunum.

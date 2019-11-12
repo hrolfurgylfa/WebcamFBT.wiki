@@ -2,4 +2,4 @@
 
 Til þess að fá input frá notendanum mun eg nota posenet sem keyrir á JavaScript útgáfunni af TensorFlow. Eina ástæðan fyrir því að ég er að nota þetta library en ekki eitthvað annað sem keyrir í forritunartugumáli sem getur talað beint við töluna er vegna þess að þetta library kemur með þjálfuðu módeli svo að ég þarf ekki að þjálfa mitt eigið módel.
 
-Output forritsins verða skipanir sem fara í gegnum OpenVR-InputEmulator og enda svo hjá SteamVR til þess að plata SteamVR að notandinn sé með trackera á fótunum.
+Output forritsins verða skipanir sem fara í gegnum OpenVR-InputEmulator og enda svo hjá SteamVR til þess að plata SteamVR að notandinn sé með trackera á fótunum. Þetta mun gera það að verkum að forrit sem stiðja FullBodyTracking og keyra á SteamVR munu sýna fætur notadans á sama stað og notandinn hefur fæturnar í alvöru heiminum.
